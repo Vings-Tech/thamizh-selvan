@@ -1,6 +1,6 @@
 {
-  "name": "Tamil Selvan — Artist Portfolio",
-  "description": "Minimal single-page portfolio for Tamil Selvan, a self-taught artist working across graphite, charcoal, and other mediums.",
+  "name": "thamizh Selvan — Artist Portfolio",
+  "description": "Minimal single-page portfolio for thamizh Selvan, a self-taught artist working across graphite, charcoal, and other mediums.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

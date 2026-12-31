@@ -16,7 +16,7 @@ export interface ArtworkSlot {
 }
 
 export const ARTIST_INFO = {
-  name: 'Tamil Selvan',
+  name: 'thamizh Selvan',
   monogram: 'TS',
   heroIntro: 'Self-taught artist working across graphite, charcoal, and other mediums.',
   phoneDisplay: '+919487252857',
@@ -66,10 +66,10 @@ export function getArtworkAltText(artwork: ArtworkSlot): string {
     }
     if (artwork.title && artwork.title.trim().length > 0) {
       return artwork.medium
-        ? `${artwork.title.trim()} — ${artwork.medium} by Tamil Selvan`
-        : `${artwork.title.trim()} by Tamil Selvan`;
+        ? `${artwork.title.trim()} — ${artwork.medium} by thamizh Selvan`
+        : `${artwork.title.trim()} by thamizh Selvan`;
     }
-    return `Original artwork ${artwork.slotCode} by Tamil Selvan`;
+    return `Original artwork ${artwork.slotCode} by thamizh Selvan`;
   }
   return `Placeholder frame for artwork slot ${artwork.slotCode} — actual artwork image not yet supplied`;
 }

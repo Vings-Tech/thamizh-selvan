@@ -61,7 +61,7 @@ export function ContactSection({ selectedArtworkLabel }: ContactSectionProps) {
     }
 
     const lines = [
-      'Hello Tamil Selvan,',
+      'Hello thamizh Selvan,',
       '',
       'I would like to inquire about an artwork or custom drawing.',
       '',

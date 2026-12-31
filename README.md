@@ -1,10 +1,10 @@
-# Tamil Selvan — Artist Portfolio
+# thamizh Selvan — Artist Portfolio
 
-A minimal, responsive portfolio for Tamil Selvan, a self-taught artist working primarily in graphite and charcoal. The site brings his artwork, artistic background, and commission inquiries together in one place.
+A minimal, responsive portfolio for thamizh Selvan, a self-taught artist working primarily in graphite and charcoal. The site brings his artwork, artistic background, and commission inquiries together in one place.
 
 ## About the Artist
 
-Tamil Selvan is a 20-year-old student and self-taught artist who has been drawing and creating art since childhood. He works in graphite, charcoal, pen, colored media, oil, acrylic, and watercolor, with graphite and charcoal as his main focus.
+thamizh Selvan is a 20-year-old student and self-taught artist who has been drawing and creating art since childhood. He works in graphite, charcoal, pen, colored media, oil, acrylic, and watercolor, with graphite and charcoal as his main focus.
 
 He is interested in sharing and selling his artwork, as well as taking on custom commissions. His ongoing artistic goals include capturing emotion and connecting with more people through his work.
 
@@ -60,4 +60,4 @@ Replace this section with the exact commands once the project’s technology sta
 
 ---
 
-Created to showcase Tamil Selvan’s art and make it easy to ask about a piece or commission a custom drawing.
+Created to showcase thamizh Selvan’s art and make it easy to ask about a piece or commission a custom drawing.

@@ -152,7 +152,7 @@ export function ArtworkLightbox({
               <p className="font-display text-2xl font-bold text-[#111318]">{displayLabel}</p>
               <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-sans text-base text-[#272D38]">
                 <span className={currentArtwork.medium ? '' : 'text-[#525A66]'}>
-                  {currentArtwork.medium ?? 'Art Of Tamil'}
+                  {currentArtwork.medium ?? 'Art Of thamizh'}
                 </span>
                 {currentArtwork.dimensions && (
                   <>

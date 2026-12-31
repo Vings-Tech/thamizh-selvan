@@ -121,7 +121,7 @@ export function FeaturedWorkSection({
                         artwork.medium ? 'text-[#272D38]' : 'text-[#525A66]'
                       }`}
                     >
-                      {artwork.medium ?? 'Art Of Tamil'}
+                      {artwork.medium ?? 'Art Of thamizh'}
                     </p>
                   </div>
 

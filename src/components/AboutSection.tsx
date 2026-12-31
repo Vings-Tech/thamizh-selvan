@@ -61,7 +61,7 @@ export function AboutSection() {
             <div className="paper-sheet rounded-2xl border border-[#111318]/15 p-7 sm:p-10">
               <div className="max-w-[64ch] space-y-5 font-sans text-lg leading-[1.78] text-[#1F242E] sm:text-[1.22rem]">
                 <p className="font-display text-3xl font-bold leading-snug text-[#111318] sm:text-4xl">
-                  I’m Tamil Selvan, a 20-year-old student and self-taught artist.
+                  I’m thamizh Selvan, a 20-year-old student and self-taught artist.
                 </p>
 
                 <p>
