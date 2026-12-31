@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Caveat", "Brush Script MT", cursive;
+  --font-sans: "Patrick Hand", "Caveat", cursive;
+  --font-hand: "Caveat", "Brush Script MT", cursive;
+  --font-mono: "Patrick Hand", "Caveat", cursive;
+
+  --color-paper: #f5f3ee;
+  --color-paper-card: #fcfbf8;
+  --color-paper-tint: #eae6dc;
+  --color-ink: #111318;
+  --color-ink-muted: #3f4652;
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+}
+
+@layer base {
+  html {
+    background-color: #f5f3ee;
+    color: #111318;
+    font-family: var(--font-sans);
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: #f5f3ee;
+    color: #111318;
+    letter-spacing: 0.012em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    color: #111318;
+    font-weight: 700;
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  label,
+  pre,
+  a,
+  p,
+  span {
+    font-family: inherit;
+  }
+
+  /* Soft organic ink-on-paper impression */
+  .ink-text {
+    text-shadow: 0 0.5px 0.5px rgba(17, 19, 24, 0.1);
+  }
+}
+
+/* Global tactile cotton-paper fiber grain overlay (zero external dependencies) */
+.paper-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='0.09'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 240px 240px;
+}
+
+/* Realistic lighting-driven crumpled/wrinkled paper relief visible on mobile & desktop */
+.section-paper-wrinkles {
+  background-color: #f5f3ee;
+  background-image:
+    /* Primary large organic fold shadows & bright paper ridges */
+    linear-gradient(
+      118deg,
+      rgba(17, 19, 24, 0.085) 0%,
+      rgba(255, 255, 255, 0.62) 16%,
+      rgba(17, 19, 24, 0.055) 28%,
+      rgba(255, 255, 255, 0.5) 41%,
+      rgba(17, 19, 24, 0.09) 55%,
+      rgba(255, 255, 255, 0.6) 69%,
+      rgba(17, 19, 24, 0.06) 84%,
+      rgba(255, 255, 255, 0.48) 100%
+    ),
+    /* Cross-angled diagonal creases so wrinkles look naturally crumpled */
+    linear-gradient(
+      34deg,
+      rgba(17, 19, 24, 0.065) 0%,
+      rgba(255, 255, 255, 0.42) 19%,
+      transparent 34%,
+      rgba(17, 19, 24, 0.075) 52%,
+      rgba(255, 255, 255, 0.52) 64%,
+      transparent 78%,
+      rgba(17, 19, 24, 0.06) 100%
+    ),
+    /* Vertical faint pocket crease shadow */
+    radial-gradient(ellipse 68% 42% at 22% 28%, rgba(255, 255, 255, 0.72), rgba(17, 19, 24, 0.045) 70%, transparent 100%),
+    radial-gradient(ellipse 58% 48% at 78% 72%, rgba(255, 255, 255, 0.65), rgba(17, 19, 24, 0.055) 72%, transparent 100%);
+  background-size: 100% 100%;
+}
+
+/* Alternate fold angle per section so every section has unique natural wrinkles */
+.section-paper-wrinkles-alt {
+  background-color: #f3f0e9;
+  background-image:
+    linear-gradient(
+      62deg,
+      rgba(17, 19, 24, 0.08) 0%,
+      rgba(255, 255, 255, 0.6) 18%,
+      rgba(17, 19, 24, 0.06) 33%,
+      rgba(255, 255, 255, 0.48) 49%,
+      rgba(17, 19, 24, 0.085) 63%,
+      rgba(255, 255, 255, 0.58) 79%,
+      rgba(17, 19, 24, 0.05) 100%
+    ),
+    linear-gradient(
+      146deg,
+      transparent 0%,
+      rgba(17, 19, 24, 0.07) 24%,
+      rgba(255, 255, 255, 0.48) 38%,
+      transparent 56%,
+      rgba(17, 19, 24, 0.075) 72%,
+      rgba(255, 255, 255, 0.54) 86%,
+      transparent 100%
+    ),
+    radial-gradient(ellipse 65% 45% at 74% 24%, rgba(255, 255, 255, 0.68), rgba(17, 19, 24, 0.05) 70%, transparent 100%),
+    radial-gradient(ellipse 56% 44% at 20% 78%, rgba(255, 255, 255, 0.6), rgba(17, 19, 24, 0.055) 74%, transparent 100%);
+  background-size: 100% 100%;
+}
+
+/* Tactile light paper sheet surface for cards & forms */
+.paper-sheet {
+  background-color: rgba(253, 252, 249, 0.88);
+  background-image: linear-gradient(
+    132deg,
+    rgba(255, 255, 255, 0.65) 0%,
+    rgba(17, 19, 24, 0.025) 48%,
+    rgba(255, 255, 255, 0.45) 100%
+  );
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 10px 26px -12px rgba(17, 19, 24, 0.11),
+    0 2px 6px rgba(17, 19, 24, 0.045);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
